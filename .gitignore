@@ -1,0 +1,15 @@
+# ===== ESP-IDF build =====
+build/
+sdkconfig
+sdkconfig.old
+
+# ===== CMake =====
+CMakeCache.txt
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
